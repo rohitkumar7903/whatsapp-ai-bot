@@ -10,6 +10,7 @@ langchain-openai==0.1.8
 
 # ── LLM Providers ─────────────────────────────────────────────
 openai==1.35.3
+groq==0.37.1
 # anthropic==0.29.0      # Uncomment to use Claude
 # google-generativeai==0.7.0  # Uncomment to use Gemini
 
@@ -18,7 +19,6 @@ pinecone-client==4.1.0
 
 # ── Embeddings ────────────────────────────────────────────────
 sentence-transformers==3.0.1
-
 
 # ── HTTP & Utilities ──────────────────────────────────────────
 requests==2.32.3
