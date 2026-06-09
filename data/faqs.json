@@ -1,0 +1,92 @@
+[
+  {
+    "category": "orders",
+    "question": "How do I track my order?",
+    "answer": "You can track your order by visiting our website at yourstore.com/track and entering your order number. You will also receive email and WhatsApp updates at each shipping milestone."
+  },
+  {
+    "category": "orders",
+    "question": "Can I cancel or modify my order?",
+    "answer": "Orders can be cancelled or modified within 1 hour of placement. After that, the order enters processing and cannot be changed. Please contact support immediately if you need to cancel."
+  },
+  {
+    "category": "orders",
+    "question": "How long does delivery take?",
+    "answer": "Standard delivery takes 3-5 business days. Express delivery (1-2 business days) is available at checkout for an additional fee. International orders take 7-14 business days."
+  },
+  {
+    "category": "returns",
+    "question": "What is your return policy?",
+    "answer": "We offer a full refund within 30 days of delivery for unused items in original packaging. Simply initiate a return from your account dashboard or contact support for a prepaid return label."
+  },
+  {
+    "category": "returns",
+    "question": "How long does a refund take to process?",
+    "answer": "Refunds are processed within 5-7 business days after we receive the returned item. The amount will appear on your original payment method within 3-5 additional business days depending on your bank."
+  },
+  {
+    "category": "returns",
+    "question": "Can I exchange a product instead of returning it?",
+    "answer": "Yes! Exchanges are available for a different size or color of the same product. Initiate an exchange from your account portal or message us directly. Exchanges are free within 30 days of purchase."
+  },
+  {
+    "category": "account",
+    "question": "How do I reset my password?",
+    "answer": "Go to the login page and click 'Forgot Password'. Enter your registered email address and we'll send you a reset link valid for 30 minutes. If you don't receive it, check your spam folder."
+  },
+  {
+    "category": "account",
+    "question": "How do I update my email address?",
+    "answer": "Log in to your account, go to Settings > Profile > Contact Information and update your email. You'll receive a verification link at the new email address to confirm the change."
+  },
+  {
+    "category": "account",
+    "question": "Can I have multiple shipping addresses saved?",
+    "answer": "Yes, you can save up to 5 shipping addresses in your account under Settings > Addresses. You can select your preferred address at checkout or add a new one during the order process."
+  },
+  {
+    "category": "payments",
+    "question": "What payment methods do you accept?",
+    "answer": "We accept Visa, Mastercard, American Express, PayPal, Apple Pay, Google Pay, and UPI. All transactions are secured with 256-bit SSL encryption."
+  },
+  {
+    "category": "payments",
+    "question": "Is it safe to save my card on your website?",
+    "answer": "Yes, your card details are tokenized and stored securely by our PCI-DSS compliant payment processor. We never store your raw card number on our servers."
+  },
+  {
+    "category": "payments",
+    "question": "Do you offer EMI or buy now pay later?",
+    "answer": "Yes, we offer 0% EMI on orders above ₹5,000 for 3, 6, and 12 months through select bank cards. Buy Now Pay Later via Simpl and LazyPay is also available at checkout."
+  },
+  {
+    "category": "products",
+    "question": "Are your products covered under warranty?",
+    "answer": "All products come with a minimum 1-year manufacturer warranty. Premium products include an extended 2-year warranty. Warranty claims can be initiated through your account or by contacting support."
+  },
+  {
+    "category": "products",
+    "question": "How do I know if a product is in stock?",
+    "answer": "In-stock items show an 'Add to Cart' button. Out-of-stock items show a 'Notify Me' button — click it and we'll WhatsApp you as soon as the product is available again."
+  },
+  {
+    "category": "support",
+    "question": "What are your customer support hours?",
+    "answer": "Our AI assistant is available 24/7 on WhatsApp. Human agents are available Monday to Saturday, 9 AM to 8 PM IST. Response time for human agents is typically under 2 hours during business hours."
+  },
+  {
+    "category": "support",
+    "question": "How do I report a damaged or wrong item?",
+    "answer": "We're sorry to hear that! Please send a photo of the damaged or incorrect item to support along with your order number. We will arrange a replacement or refund within 24 hours, no return required."
+  },
+  {
+    "category": "shipping",
+    "question": "Do you ship internationally?",
+    "answer": "Yes, we ship to 45+ countries. International shipping costs and delivery times vary by destination. Import duties and taxes may apply and are the responsibility of the customer."
+  },
+  {
+    "category": "shipping",
+    "question": "What happens if my package is lost in transit?",
+    "answer": "If your package is marked as delivered but not received, or hasn't moved for 5+ business days, contact us immediately. We will file a claim with the courier and send a replacement or full refund within 7 days."
+  }
+]
